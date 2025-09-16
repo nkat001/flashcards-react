@@ -6,6 +6,7 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 In the project directory, you can run:
 
+### powershell -ExecutionPolicy Bypass -Command "json-server -w ./data/db.json"
 ### `npm start`
 
 Runs the app in the development mode.\
